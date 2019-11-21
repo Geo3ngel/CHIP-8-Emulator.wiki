@@ -1,0 +1,1 @@
+Detail how to set up the project for visual studio to run it in C#
